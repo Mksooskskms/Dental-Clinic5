@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dental Clinic - المرضى</title>
+  <link rel="stylesheet" href="../CSS/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Dental Clinic</h1>
+    <nav>
+      <a href="index.html">🏠 الرئيسية</a>
+      <a href="appointments.html">🗓️ المواعيد</a>
+    </nav>
+  </header>
+  <main>
+    <form id="patientForm">
+      <input type="text" placeholder="اسم المريض" id="name" required />
+      <input type="text" placeholder="رقم الهاتف" id="phone" required />
+      <textarea placeholder="ملاحظات" id="notes"></textarea>
+      <button type="submit">➕ إضافة مريض</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>الاسم</th>
+          <th>الرقم</th>
+          <th>ملاحظات</th>
+          <th>إجراءات</th>
+        </tr>
+      </thead>
+      <tbody id="patientTable"></tbody>
+    </table>
+  </main>
+  <script src="../JS/script.js"></script>
+</body>
+</html>

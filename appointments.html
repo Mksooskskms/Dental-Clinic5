@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dental Clinic - المواعيد</title>
+  <link rel="stylesheet" href="../CSS/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Dental Clinic</h1>
+    <nav>
+      <a href="index.html">🏠 الرئيسية</a>
+      <a href="patients.html">📋 المرضى</a>
+    </nav>
+  </header>
+  <main>
+    <form id="appointmentForm">
+      <input type="text" placeholder="اسم المريض" id="appointmentName" required />
+      <input type="datetime-local" id="appointmentTime" required />
+      <button type="submit">➕ إضافة موعد</button>
+    </form>
+
+    <ul id="appointmentList"></ul>
+  </main>
+  <script src="../JS/script.js"></script>
+</body>
+</html>
